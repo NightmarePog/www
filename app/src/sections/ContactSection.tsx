@@ -324,7 +324,6 @@ export const ContactSection = () => {
         <div className="text-ink-faint mx-auto flex h-8 max-w-7xl items-center justify-between gap-4 px-6">
           <div className="flex items-center gap-4">
             <span className="text-ice">⎇ main</span>
-            <span>© {new Date().getFullYear()} Lukáš Erl</span>
           </div>
           <div className="flex items-center gap-4">
             <a

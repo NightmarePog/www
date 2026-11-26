@@ -13,12 +13,12 @@ export function App() {
     <MotionConfig reducedMotion="user">
       <TooltipProvider>
         <Helmet>
-          <title>Lukáš Erl — Student Developer</title>
+          <title>Lukáš Erl - Student Developer</title>
           <meta
             name="description"
             content="Portfolio of Lukáš Erl, a student developer building full-stack web apps, Roblox games, and Kotlin tooling."
           />
-          <meta property="og:title" content="Lukáš Erl — Student Developer" />
+          <meta property="og:title" content="Lukáš Erl - Student Developer" />
           <meta
             property="og:description"
             content="Full-stack web apps, Roblox games, and Kotlin tooling."
