@@ -74,7 +74,7 @@ export const HeroSection = () => (
           variants={introItem}
           className="text-ink-muted mb-10 max-w-md text-lg leading-relaxed"
         >
-          I build full-stack web apps and Roblox games, and I play cybersecurity competitions.
+          I build full-stack web apps and Roblox games, and I compete in cybersecurity competitions.
         </motion.p>
 
         <motion.div variants={introItem} className="mb-10 flex flex-wrap items-center gap-4">
@@ -161,6 +161,8 @@ export const HeroSection = () => (
             <VA>name</VA>
             <PL>, </PL>
             <VA>age</VA>
+            <PL>, </PL>
+            <VA>base</VA>
             <PL>, </PL>
             <VA>focus</VA>
             <PL>{' };'}</PL>

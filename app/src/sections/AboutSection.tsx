@@ -64,8 +64,8 @@ const aboutLines: CodeLine[] = [
     content: (
       <span className="text-ink-muted">
         Most of my time goes into full-stack web apps and multiplayer Roblox games written in
-        TypeScript. On the side I play security competitions and made the national finals of
-        Kybersoutěž and HAXAGON Skirmish in 2026.
+        TypeScript. On the side I compete in security competitions, and I made the national finals
+        of Kybersoutěž and HAXAGON Skirmish in 2026.
       </span>
     ),
   },

@@ -107,7 +107,7 @@ const BatOutput = () => (
       <span className="pl-3">
         <span className="text-ink-faint">File: </span>
         <span className="text-ink font-semibold">contact.toml</span>
-        <span className="text-ink-faint ml-4 hidden sm:inline">Size: 312 B</span>
+        <span className="text-ink-faint ml-4 hidden sm:inline">Size: 286 B</span>
       </span>
     </div>
     <BatRule joint="┼" />
