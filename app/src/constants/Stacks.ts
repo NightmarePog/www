@@ -118,8 +118,8 @@ export const gameDevStack: IconButtonProps[] = [
   {
     name: 'Godot',
     icon: SiGodotengine,
-    description: 'I led a VR game in Godot at VR Centrum.',
-    projects: [{ name: 'VR Centrum game projects' }],
+    description: 'I led development of a VR game in Godot at VR Centrum.',
+    projects: [{ name: 'VR Centrum game' }],
   },
   {
     name: 'Roblox Studio',

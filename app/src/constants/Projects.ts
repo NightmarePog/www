@@ -61,7 +61,7 @@ export const Projects: Project[] = [
   },
   {
     name: 'Flamework Hotbar',
-    description: 'Prototype of an expandable Roblox inventory and hotbar UI.',
+    description: 'Prototype of an extensible Roblox inventory and hotbar UI.',
     link: 'https://github.com/NightmarePog/Flamework-Hotbar',
     image: '/projects/hotbar.webp',
     imageAlt: 'Flamework Hotbar UI assets',
